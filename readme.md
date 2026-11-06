@@ -1,14 +1,14 @@
 # Description
 
-This repository contains a script that automates the installation process of a Tlauncher modpack called "GGIFT" for Minecraft. The script is designed to check for changes, update the modpack if necessary, or even install it if it's not already present.
+This repository contains a script that installs a TLauncher modpack called "GGIFT" for Minecraft. The script checks for version changes, then installs it if it's not already present or updates it.
 
-The built executable for Windows can be downloaded directly from this link: [GGIFT Updater Executable](https://drive.google.com/file/d/1-6nzBupZYNoxCeYPfBu6jYkgbekgvKE7/view?usp=drive_link)
+The built executable for Windows can be downloaded directly from this link: [GGIFT Updater Executable](https://github.com/Daniel-Fonseca-S/ggift-updater/releases/download/release/ggift_updater.exe)
 
 # Dependencies
 
 - Python 3.x
 - requests library (can be installed via pip)
-- Tlauncher is installed on your system
+- TLauncher is installed on your system
 - PyInstaller (if you want to create an executable)
 
 # How to Use
@@ -40,13 +40,13 @@ The built executable for Windows can be downloaded directly from this link: [GGI
      ggift_updater.exe
      ```
 
-4. **Follow Prompts**: The script will guide you through the installation or update process. It will check for existing installations of the GGIFT modpack and update it if necessary.
+4. **Follow Prompts**: The script will guide you through the installation or update process. It checks the existing GGIFT modpack installation and updates it accordingly.
 
 # Notes
 
-- Ensure that Tlauncher is properly installed and configured on your system before running the script.
-- The script is designed to work on Windows systems where Tlauncher is commonly used.
-- The script can work on other operating systems, but Tlauncher must be installed, and the paths may need to be adjusted accordingly.
+- Ensure that TLauncher is properly installed and configured on your system before running the script.
+- The script is designed to work on Windows systems where TLauncher is commonly used.
+- The script can work on other operating systems, but TLauncher must be installed, and the paths may need to be adjusted accordingly.
 - The script does not overwrite any existing worlds or user data, neither in a previous installation nor in other modpacks.
-- The script contains error handling to manage common issues such as network errors or file access problems, and it can restore the previous state in case of failures. There is no need to back up your data manually.
-- No need for uninstalling previous versions of the modpack, the script will handle updates seamlessly.
+- The script contains error handling to manage common issues such as network errors or file access problems, and it can restore the previous state in case of failures; no need to back up your data manually.
+- No need to uninstall previous versions of the modpack; the script will handle updates seamlessly.
